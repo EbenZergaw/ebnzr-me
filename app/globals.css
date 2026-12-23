@@ -2,22 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
 html{
-  background-image: url('../public/pattern.png');
+  background-image: url('/pattern.png');
   background-size: 20%;
   background-repeat: repeat;
 }
 
 h1, h2, h3, .chakra{
-    font-family: 'Chakra Petch', sans-serif;
-    /* font-weight: 500; */
+    font-family: var(--font-chakra), 'Chakra Petch', sans-serif;
 }
 
 div, p, span, a {
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-inter), "Inter", sans-serif;
 }
 
 .dark h1, .dark h2, .dark h3, .dark.chakra{
@@ -33,7 +29,7 @@ div, p, span, a {
   }
 
   html{
-    background-image: url('../public/pattern.png');
+    background-image: url('/pattern.png');
     background-size: 80%;
     background-repeat: repeat;
   }
