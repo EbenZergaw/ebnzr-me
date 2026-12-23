@@ -16,7 +16,7 @@ h1, h2, h3, .chakra{
     /* font-weight: 500; */
 }
 
-div, p, span {
+div, p, span, a {
   font-family: "Inter", sans-serif;
 }
 
@@ -39,11 +39,11 @@ div, p, span {
   }
 }
 
-.dark div, .dark p, .dark span {
+.dark div, .dark p, .dark span, .dark a {
   color: #B9C3DE;
 }
 
-.light div, .light p, .light span {
+.light div, .light p, .light span, .light a {
   color: black
 }
 
